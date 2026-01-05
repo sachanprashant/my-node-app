@@ -7,10 +7,9 @@ const PORT = process.env.PORT || 3000;
 
 const app = express();
 
-const PORT = 3000;
 
 app.get('/', (req, res) => {
-  res.send('Hello from Node.js Express!');
+  res.send('Welcome to Nodejs.Hello from Node.js Express!');
 });
 
 app.listen(PORT, () => {
